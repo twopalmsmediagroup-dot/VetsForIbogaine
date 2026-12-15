@@ -43,7 +43,7 @@ export default function Header({ tagline }: { tagline?: string | null }) {
                 <Link
                   href={n.href}
                   aria-current={isActive(n.href) ? "page" : undefined}
-                  className={`relative py-2 text-[0.7rem] font-semibold whitespace-nowrap tracking-[0.12em] uppercase transition-colors ${
+                  className={`relative py-2 text-[0.76rem] font-semibold whitespace-nowrap tracking-[0.1em] uppercase transition-colors ${
                     isActive(n.href) ? "text-accent after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-accent" : "text-navy-900 hover:text-accent"
                   }`}
                 >

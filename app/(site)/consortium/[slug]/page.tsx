@@ -48,12 +48,12 @@ export default async function AreaPage({ params }: Props) {
               <ul className="mt-3 divide-y divide-line border-y border-line">
                 {resources.map((r) => (
                   <li key={r.id} className="py-4">
-                    <p className="eyebrow !text-[0.62rem]">{r.resource_type}{r.published_date ? ` · ${formatDate(r.published_date)}` : ""}</p>
+                    <p className="eyebrow !text-[0.74rem]">{r.resource_type}{r.published_date ? ` · ${formatDate(r.published_date)}` : ""}</p>
                     <h3 className="mt-1 text-lg font-semibold text-navy-900">
                       {r.url ? <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-accent">{r.title} <External /></a> : r.title}
                     </h3>
                     {r.description && <p className="mt-1 text-sm text-muted">{r.description}</p>}
-                    {r.citation && <p className="mt-1 text-xs italic text-muted">{r.citation}</p>}
+                    {r.citation && <p className="mt-1 text-sm italic text-muted">{r.citation}</p>}
                   </li>
                 ))}
               </ul>
@@ -85,7 +85,7 @@ export default async function AreaPage({ params }: Props) {
             <p className="mt-3 text-sm text-white/90">Is your organization working in this area? Connect with the consortium.</p>
             <Link href="/contact?type=join" className="btn btn-primary mt-5 w-full justify-center">Join the Consortium</Link>
           </div>
-          <div className="border-l-2 border-accent bg-white p-5 text-xs leading-relaxed text-muted">
+          <div className="border-l-2 border-accent bg-white p-5 text-sm leading-relaxed text-muted">
             {s.disclaimer_short} <Link href="/medical-disclaimer" className="underline">Read the full disclaimer.</Link>
           </div>
         </aside>

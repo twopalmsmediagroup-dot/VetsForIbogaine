@@ -52,7 +52,7 @@ export function FactsPanel({ className }: { className?: string }) {
           </li>
         ))}
       </ul>
-      <Link href="/about-ibogaine" className="mt-8 inline-flex items-center gap-2 text-xs font-bold tracking-[0.14em] text-accent uppercase hover:text-white">
+      <Link href="/about-ibogaine" className="mt-8 inline-flex items-center gap-2 text-[0.8rem] font-bold tracking-[0.14em] text-accent uppercase hover:text-white">
         See the sources <ArrowRight />
       </Link>
     </Panel>

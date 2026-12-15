@@ -22,12 +22,12 @@ export default function ArticleCard({ a }: { a: Article }) {
             </svg>
             <span className="relative h-px w-10 bg-accent-soft/70" />
             <span className="display accent-text relative mt-3 text-2xl leading-tight sm:text-3xl">{a.source_name || ARTICLE_TYPE_LABELS[a.article_type]}</span>
-            <span className="relative mt-2 text-[0.65rem] font-semibold tracking-[0.2em] text-white/60 uppercase">{a.source_name ? ARTICLE_TYPE_LABELS[a.article_type] : "Vets for Ibogaine"}</span>
+            <span className="relative mt-2 text-[0.74rem] font-semibold tracking-[0.2em] text-white/60 uppercase">{a.source_name ? ARTICLE_TYPE_LABELS[a.article_type] : "Vets for Ibogaine"}</span>
           </div>
         )}
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <p className="eyebrow !text-[0.65rem]">{label}</p>
+        <p className="eyebrow !text-[0.76rem]">{label}</p>
         <h3 className="display mt-2 text-xl leading-snug text-navy-900">
           {external ? (
             <a href={articleHref(a)} target="_blank" rel="noopener noreferrer" className="after:absolute after:inset-0 focus:outline-none">
@@ -38,7 +38,7 @@ export default function ArticleCard({ a }: { a: Article }) {
           )}
         </h3>
         {a.excerpt && <p className="mt-2 line-clamp-3 text-sm text-muted">{a.excerpt}</p>}
-        <p className="mt-auto flex items-center gap-1.5 pt-4 text-[0.7rem] font-semibold tracking-[0.1em] uppercase text-muted">
+        <p className="mt-auto flex items-center gap-1.5 pt-4 text-[0.78rem] font-semibold tracking-[0.1em] uppercase text-muted">
           {formatDate(a.published_at)} {external && <External />}
         </p>
       </div>
