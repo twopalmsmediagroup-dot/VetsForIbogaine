@@ -75,7 +75,8 @@ export const ENTITIES: Record<string, Entity> = {
       { name: "url", label: "Link", type: "url", wide: true },
       { name: "resource_type", label: "Type", type: "select", defaultValue: "other", options: [
         { value: "study", label: "Study" }, { value: "report", label: "Report" }, { value: "guide", label: "Guide" },
-        { value: "policy", label: "Policy / legislation" }, { value: "video", label: "Video" }, { value: "other", label: "Other" },
+        { value: "policy", label: "Policy / legislation" }, { value: "video", label: "Video" },
+        { value: "news", label: "News outlet" }, { value: "other", label: "Other" },
       ] },
       STATUS, AREA,
       { name: "published_date", label: "Publication date", type: "date" },
