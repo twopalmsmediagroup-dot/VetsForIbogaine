@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const desc = a.seo_description || a.excerpt || undefined;
   return {
     title: a.title, description: desc, alternates: { canonical: `/news/${a.slug}` },
-    openGraph: { type: "article", title: a.title, description: desc, publishedTime: a.published_at || undefined, images: a.cover_image_url ? [a.cover_image_url] : undefined },
+    openGraph: { type: "article", title: a.title, description: desc, publishedTime: a.published_at || undefined, images: [a.cover_image_url || "/opengraph-image"] },
   };
 }
 

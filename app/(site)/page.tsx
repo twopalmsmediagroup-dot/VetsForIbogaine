@@ -114,7 +114,7 @@ export default async function Home() {
                 <li key={a.id} className="bg-navy-900">
                   <Link href={`/consortium/${a.slug}`} className="group flex h-full flex-col items-center px-3 py-7 text-center transition hover:bg-navy-800">
                     <Icon className="text-accent transition group-hover:scale-110" />
-                    <span className="mt-3 text-[0.74rem] font-extrabold tracking-[0.14em] uppercase text-white">{a.title}</span>
+                    <span className="mt-3 text-[0.8rem] font-extrabold tracking-[0.12em] uppercase text-white">{a.title}</span>
                     <span className="mt-1.5 text-[0.8rem] leading-snug font-medium text-white/90">{a.eyebrow}</span>
                   </Link>
                 </li>
@@ -122,7 +122,7 @@ export default async function Home() {
             })}
             {areas.length % 2 !== 0 && (
               <li className="flex items-center justify-center bg-navy-900 p-4">
-                <Link href="/consortium" className="text-xs font-semibold tracking-[0.14em] uppercase text-accent-soft hover:text-accent">All focus areas →</Link>
+                <Link href="/consortium" className="text-[0.8rem] font-semibold tracking-[0.14em] uppercase text-accent-soft hover:text-accent">All focus areas →</Link>
               </li>
             )}
           </ul>
@@ -145,7 +145,7 @@ export default async function Home() {
                   <span className="display text-xl text-navy-900">{o.name}</span>
                   <div><RelationshipBadge r={o.relationship} /></div>
                   {o.description && <p className="mt-1 line-clamp-2 text-sm text-muted">{o.description}</p>}
-                  {o.location && <p className="mt-auto pt-1 text-xs font-medium tracking-wide text-navy-700">{o.location}</p>}
+                  {o.location && <p className="mt-auto pt-1 text-sm font-medium tracking-wide text-navy-700">{o.location}</p>}
                 </li>
               ))}
             </ul>

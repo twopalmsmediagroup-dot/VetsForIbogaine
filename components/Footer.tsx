@@ -26,13 +26,13 @@ export default function Footer({ s }: { s: Settings }) {
               <span className="text-navy-900">VETS FOR </span><span className="accent-text">IBOGAINE</span>
             </span>
           </Link>
-          <p className="mt-3 text-[0.62rem] font-semibold tracking-[0.2em] uppercase text-accent">{s.tagline || "Advocacy • Collaboration • Education"}</p>
+          <p className="mt-3 text-[0.72rem] font-bold tracking-[0.16em] uppercase text-accent">{s.tagline || "Advocacy • Collaboration • Education"}</p>
           <p className="display mt-4 max-w-xs text-xl text-navy-900">{s.footer_tagline || "Informed veterans. Better options."}</p>
           {s.contact_email && <a href={`mailto:${s.contact_email}`} className="mt-3 inline-block text-sm font-medium text-navy-700 underline decoration-accent/60 underline-offset-4 hover:text-accent">{s.contact_email}</a>}
         </div>
         {COLS.map((c) => (
           <nav key={c.title} aria-label={c.title}>
-            <h2 className="text-xs font-bold tracking-[0.16em] text-accent uppercase">{c.title}</h2>
+            <h2 className="text-[0.8rem] font-bold tracking-[0.16em] text-accent uppercase">{c.title}</h2>
             <ul className="mt-3 space-y-2 text-sm">
               {c.links.map(([label, href]) => (
                 <li key={href}><Link href={href} className="text-navy-800 hover:text-accent">{label}</Link></li>
@@ -56,7 +56,7 @@ export default function Footer({ s }: { s: Settings }) {
         )}
       </div>
       <div className="on-dark bg-navy-950">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-xs text-white/75 sm:px-6 md:flex-row md:justify-between lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-5 text-[0.82rem] text-white/80 sm:px-6 md:flex-row md:justify-between lg:px-8">
           <p>© {new Date().getFullYear()} Vets for Ibogaine. All rights reserved.</p>
           <p className="md:max-w-2xl md:text-right">
             Educational information only. Not medical advice. Ibogaine is not FDA-approved. {s.disclaimer_short}

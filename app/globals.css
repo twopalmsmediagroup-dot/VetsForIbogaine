@@ -43,7 +43,7 @@ body {
   /* Small caps label used across the design */
   .eyebrow {
     font-family: var(--font-sans);
-    font-size: 0.72rem;
+    font-size: 0.8rem;
     font-weight: 700;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -60,7 +60,7 @@ body {
 
   .btn {
     display: inline-flex; align-items: center; gap: 0.6rem;
-    padding: 0.85rem 1.4rem; font-size: 0.74rem; font-weight: 700;
+    padding: 0.85rem 1.4rem; font-size: 0.8rem; font-weight: 700;
     letter-spacing: 0.14em; text-transform: uppercase; border-radius: 2px;
     transition: background-color .2s, color .2s, border-color .2s, transform .2s;
   }
