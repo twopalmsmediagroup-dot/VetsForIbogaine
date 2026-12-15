@@ -37,13 +37,13 @@ export default function Header({ tagline }: { tagline?: string | null }) {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <div className="min-w-0 shrink-0"><Wordmark tagline={tagline} /></div>
         <nav aria-label="Main" className="hidden xl:block">
-          <ul className="flex items-center gap-5 2xl:gap-6">
+          <ul className="flex items-center gap-4 2xl:gap-6">
             {NAV.filter((n) => n.href !== "/" && !("mobileOnly" in n)).map((n) => (
               <li key={n.href}>
                 <Link
                   href={n.href}
                   aria-current={isActive(n.href) ? "page" : undefined}
-                  className={`relative py-2 text-[0.76rem] font-semibold whitespace-nowrap tracking-[0.1em] uppercase transition-colors ${
+                  className={`relative py-2 text-[0.75rem] font-semibold whitespace-nowrap tracking-[0.07em] uppercase transition-colors ${
                     isActive(n.href) ? "text-accent after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-accent" : "text-navy-900 hover:text-accent"
                   }`}
                 >
