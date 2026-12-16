@@ -2,12 +2,12 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Article } from "@/lib/types";
 import { ARTICLE_TYPE_LABELS, formatDate } from "@/lib/data";
-import { articleHref, isExternalArticle } from "@/lib/articles";
+import { articleHref, articleLabel, isExternalArticle } from "@/lib/articles";
 import { External } from "./Icons";
 
 export default function ArticleCard({ a }: { a: Article }) {
   const external = isExternalArticle(a);
-  const label = external ? a.source_name || "In the News" : ARTICLE_TYPE_LABELS[a.article_type];
+  const label = articleLabel(a, ARTICLE_TYPE_LABELS);
   return (
     <article className="group relative flex h-full flex-col bg-white shadow-[0_1px_0_rgba(0,0,0,0.04)] ring-1 ring-line/60 transition hover:-translate-y-0.5 hover:shadow-lg">
       <div className="relative aspect-[16/9] overflow-hidden">

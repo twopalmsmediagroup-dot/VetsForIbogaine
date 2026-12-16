@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound, redirect } from "next/navigation";
 import { ARTICLE_TYPE_LABELS, SITE_URL, formatDate, getArticle, getSettings } from "@/lib/data";
-import { isExternalArticle } from "@/lib/articles";
+import { articleLabel, isExternalArticle } from "@/lib/articles";
 import Markdown from "@/components/Markdown";
 
 export const revalidate = 300;
@@ -40,7 +40,7 @@ export default async function ArticlePage({ params }: Props) {
       <header className="border-b border-line bg-white">
         <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 md:py-14">
           <Link href="/news" className="text-xs font-semibold tracking-[0.14em] uppercase text-muted hover:text-accent">← All articles</Link>
-          <p className="eyebrow mt-6">{ARTICLE_TYPE_LABELS[a.article_type]}</p>
+          <p className="eyebrow mt-6">{articleLabel(a, ARTICLE_TYPE_LABELS)}</p>
           <h1 className="display mt-3 text-4xl text-navy-900 sm:text-5xl">{a.title}</h1>
           <span className="title-rule mt-6" aria-hidden="true" />
           {a.excerpt && <p className="mt-6 text-lg text-muted">{a.excerpt}</p>}

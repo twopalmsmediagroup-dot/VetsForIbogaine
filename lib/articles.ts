@@ -11,3 +11,8 @@ export function articleHref(a: { article_type?: unknown; source_url?: unknown; b
 export function cardGridCols(n: number) {
   return n === 4 ? "sm:grid-cols-2 xl:grid-cols-4" : "sm:grid-cols-2 lg:grid-cols-3";
 }
+
+/** Label shown above an article: the outlet's name for "In the News" items, otherwise the article type. */
+export function articleLabel(a: { article_type: string; source_name?: string | null }, typeLabels: Record<string, string>) {
+  return a.article_type === "media_coverage" && a.source_name ? a.source_name : typeLabels[a.article_type];
+}
