@@ -9,7 +9,10 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: supabaseHost, pathname: "/storage/v1/object/public/**" }],
   },
   async redirects() {
-    return [{ source: "/research", destination: "/consortium/scientific-research", permanent: false }];
+    return [
+      { source: "/research", destination: "/consortium/scientific-research", permanent: false },
+      { source: "/news/https-med-stanford-edu-news-all-news-2026-10-ibogaine-veterans-html", destination: "/news/stanford-ibogaine-veterans-one-year", permanent: true },
+    ];
   },
   async headers() {
     return [
